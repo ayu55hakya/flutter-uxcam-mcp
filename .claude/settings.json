@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "flutter-mcp": {
+      "command": "/Users/ayushshakya/.local/bin/uv",
+      "args": ["run", "mcp_server.py"],
+      "cwd": "/Users/ayushshakya/Documents/meromcp/flutter_mcp"
+    }
+  }
+}
